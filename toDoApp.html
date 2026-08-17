@@ -3,7 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Список задач v.1</title>
+    <title>Список задач v2</title>
+    <style>
+        <!-- Стиль для зачеркивания и прозрачности выполненной задачи -->
+        .completed {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+        li {
+            margin-bottom: 8px;
+            list-style: none;
+        }
+        input[type="checkbox"] {
+            margin-right: 8px;
+        }
+        button.delete-button {
+            margin-left: 12px;
+        }
+    </style>
 </head>
 <body>
     <h2>Список задач</h2>
@@ -13,8 +30,9 @@
         <button id="addButton">Добавить</button>
     </div>
     
+    <!-- Общий родитель, на который повесим делегирование -->
     <ul id="taskList"></ul>
 
-    <script src="scriptV1.js" defer></script>
+    <script src="scriptV2.js" defer></script>
 </body>
 </html>
